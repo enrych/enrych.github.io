@@ -93,10 +93,9 @@ export default function InitlePage() {
         straight into the next round.
       </p>
 
-      <h2>Privacy and ads</h2>
+      <h2>Privacy</h2>
       <p>
-        Initle doesn&apos;t ask for your email or real name. Party rooms are deleted a few hours after the game ends. Solo mode may show ads to keep the game free; party
-        rooms and the TV screen never do. The full details are in{" "}
+        Initle doesn&apos;t ask for your email or real name. Party rooms are deleted a few hours after the game ends. Initle shows no ads. The full details are in{" "}
         <a href="https://initle.enry.ch/privacy">Initle&apos;s privacy policy</a>.
       </p>
     </Prose>
