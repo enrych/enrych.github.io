@@ -31,7 +31,7 @@ export default function About() {
       <h2>What Enrych stands for</h2>
       <ul>
         <li>
-          <strong>Free to use.</strong> Initle may show a few ads in single-player mode to cover running costs; the tools themselves don&apos;t.
+          <strong>Free to use.</strong> No ads, in Initle or the tools.
         </li>
         <li>
           <strong>Privacy.</strong> No accounts unless they&apos;re genuinely useful, and no selling of data.
